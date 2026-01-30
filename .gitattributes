@@ -1,0 +1,18 @@
+# GitHub Linguist Configuration
+# This file helps GitHub recognize the project language
+
+# Mark Arduino INO files as C++
+*.ino linguist-language=C++
+
+# Mark header files
+*.h linguist-language=C++
+
+# Mark Markdown linguist-det files
+*.mdectable=true
+
+# Hide documentation images
+docs/** linguist-documentation
+
+# Show source code
+src/** linguist-language=C++
+
